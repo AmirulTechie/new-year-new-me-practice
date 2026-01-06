@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #fff;
+    font-family: "Work Sans", sans-serif;
+}
+.headerSection{
+    background: url(../images/banner/banner1.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    position: relative;
+}
+.headerContents{
+    width: 525px;
+    text-align: right;
+    max-width: 514px;
+    margin-left: 1100px;
+    padding-top: 216px;
+    
+}
+.headerContents h1{
+    font-size: 65px;
+    font-weight: bold;
+}
+.headerContents p{
+    font-size: 16px;
+    line-height: 26px;
+    margin-top: 24px;
+    margin-bottom: 32px;
+}
+
+.headerContents button{
+    width: 160px;
+    height: 64px;
+    font-size: 20px;
+    font-weight: 600;
+    background: #F15B22;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+
+.failureSection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 87px;
+    margin-top: 121px;
+}
+.myFailure{
+    width: 416px;
+    padding-top: 239px;
+}
+
+.myFailure h1{
+    width: 288px;
+}
+.myFailure .para{
+    width: 416px;
+    font-size: 16px;
+    line-height: 26px;
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+.myFailure .ticks{
+    margin-bottom: 8px;
+}
