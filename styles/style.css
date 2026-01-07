@@ -184,4 +184,5 @@ footer {
 
 .socials{
     display: flex;
+    gap: 17px;
 }
