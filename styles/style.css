@@ -7,6 +7,9 @@ body{
     background-color: #fff;
     font-family: "Work Sans", sans-serif;
 }
+button:hover{
+    cursor: pointer;
+}
 .headerSection{
     background: url(../images/banner/banner1.png);
     background-size: cover;
@@ -59,6 +62,8 @@ body{
 
 .myFailure h1{
     width: 288px;
+    font-size: 40px;
+    font-weight: bold;
 }
 .myFailure .para{
     width: 416px;
@@ -69,4 +74,114 @@ body{
 }
 .myFailure .ticks{
     margin-bottom: 8px;
+}
+.planSection{
+    max-width: 1141px;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 130px;
+}
+.planSection h1{
+    margin: 0 auto;
+    font-size: 40px;
+    font-weight: bold
+}
+.planCardsSection{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 150px;
+    margin-top: 56px;
+    margin-bottom: 130px;
+}
+.ctaSection{
+    background:url(../images/gradient2.png),
+    url(../images/watch.png);
+    margin: 0 auto;
+    max-width: 1140px;
+    background-repeat: no-repeat, no-repeat;
+    background-position: left bottom, center;
+    background-size: cover;
+    padding: 59px;
+    margin-bottom: 130px;
+}
+.ctaInfo{
+    width: 459px;
+}
+.ctaSection .ctaInfo h1{
+    font-size: 40px;
+    color: #fff;
+    margin-bottom: 24px;
+}
+.ctaSection .ctaInfo button{
+    width: 160px;
+    height: 64px;
+    font-size: 20px;
+    font-weight: 600;
+    background: #fff;
+    border: none;
+    border-radius: 5px;
+    color: #F15B22;
+}
+
+footer {
+    width: 100%;
+    background: #000;
+    color: #fff;
+}
+
+.footerInfoSection {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 130px 230px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.extraInfo{
+    width: 485px;
+}
+.extraInfo h1{
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.extraInfo p{
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 24px;
+}
+
+.subscribe h3{
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 31px;
+}
+.subscribe input{
+    display: block;
+    background: transparent;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    width: 325px;
+    padding: 21px 158px 22px 21px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.subscribe button{
+    margin-top: 16px;
+    width: 171px;
+    padding: 20px 36px;
+    font-size: 20px;
+    font-weight: 600;
+    background: #fff;
+    border: none;
+    border-radius: 10px;
+    color: #F15B22;
+}
+
+.socials{
+    display: flex;
 }
